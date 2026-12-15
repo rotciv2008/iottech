@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+  MAPA DEL SITIO
+  [01] HEAD: SEO, favicon (assets/favicon.jpg), Open Graph y medición
+  [02] HEADER: logo (assets/logo.jpg) y navegación multipágina
+  [03] CONTENIDO PRINCIPAL: bloques fieles a la ficha del cliente
+  [04] CONTACTO / UBICACIÓN: canales verificados y Google Maps
+  [05] FOOTER: navegación secundaria y datos legales
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Tech | Especialistas en proyectos basados en IoT Internet de las Cosas</title>
+  <meta name="description" content="Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables. Cobertura en Latam desde Bogotá, Colombia.">
+  <!-- TODO [PENDIENTE CLIENTE]: Agregar etiqueta <link rel="canonical" href="https://DOMINIO-DEFINITIVO/..."> cuando se confirme el dominio final -->
+
+  <!-- Favicon solicitado en carpeta assets -->
+  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
+  <link rel="apple-touch-icon" href="assets/favicon.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="IoT Tech">
+  <meta property="og:title" content="IoT Tech | Especialistas en proyectos basados en IoT Internet de las Cosas">
+  <meta property="og:description" content="Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables. Cobertura en Latam desde Bogotá, Colombia.">
+  <meta property="og:image" content="assets/seccion1foto1.jpg">
+
+  <!-- Tipografías legibles con soporte completo en español -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "IoT Tech",
+    "description": "Especialistas en proyectos basados en IoT Internet de las cosas. Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables.",
+    "telephone": "+573054213873",
+    "email": "comercial@iottech.com.co",
+    "founder": {
+      "@type": "Person",
+      "name": "José Acevedo"
+    },
+    "foundingDate": "2016-10",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Carrera 13 #93 35",
+      "addressLocality": "Bogotá",
+      "addressCountry": "CO"
+    },
+    "areaServed": "Latam",
+    "hasMap": "https://maps.app.goo.gl/gmguYCddTYzzJvRZ8"
+  }
+  </script>
+</head><body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- [02] HEADER: Logo en assets/logo.jpg y navegación multipágina -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="IoT Tech - Ir al inicio">
+        <img class="brand-logo" src="assets/logo.jpg" alt="Logotipo de IoT Tech" width="140" height="42">
+        <span class="brand-name">IoT Tech</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal">
+        Menú
+      </button>
+
+      <nav class="site-nav" id="menu-principal" data-nav-menu aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="tecnologias.html">Tecnologías</a></li>
+          <li><a href="soluciones.html">Nuestras Soluciones</a></li>
+          <li><a href="compania.html">Nuestra Compañía</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary"
+             href="https://wa.me/573054213873?text=Hola%20IoT%20Tech%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20soluciones%20IoT."
+             target="_blank"
+             rel="noopener noreferrer"
+             data-track="click_whatsapp"
+             data-location="header">
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido-principal">
+    <!--
+    [SECCIÓN: HERO FULL-BLEED]
+    EDICIÓN: La imagen de fondo se configura en css/styles.css (.hero-fullbleed) apuntando a assets/seccion1foto1.jpg.
+    El degradado oscuro sutil a la izquierda protege la legibilidad del texto sin teñir la fotografía.
+    -->
+    <section class="hero-fullbleed" aria-labelledby="hero-titulo">
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">Internet de las Cosas (IoT) · Latam</span>
+          <h1 id="hero-titulo">IoT Tech, especialistas en proyectos basados en IoT Internet de las cosas.</h1>
+          <p class="hero-lead">
+            Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary"
+               href="https://wa.me/573054213873?text=Hola%20IoT%20Tech%2C%20me%20gustar%C3%ADa%20conocer%20sus%20soluciones%20IoT."
+               target="_blank"
+               rel="noopener noreferrer"
+               data-track="click_whatsapp"
+               data-location="hero">
+              Contactar por WhatsApp
+            </a>
+            <a class="btn btn-outline-light" href="soluciones.html">
+              Explorar Soluciones
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--
+    [SECCIÓN: PROPUESTA DE VALOR E INICIO]
+    EDICIÓN: Bloques correspondientes a las fotos seccion1foto2.jpg a seccion1foto5.jpg en la carpeta assets/.
+    -->
+    <section class="section" aria-labelledby="propuesta-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Innovación Abierta y Hardware + Software</span>
+          <h2 id="propuesta-titulo">Personalizamos la solución en tiempos reducidos</h2>
+        </div>
+
+        <article class="feature-row">
+          <div class="prose">
+            <h3>“Desarrollamos el poder del IOT “Internet de las Cosas”</h3>
+            <p>
+              Somos una empresa líder en el desarrollo de soluciones tecnológicas para retos de innovación abierta. Especializados en Internet de las Cosas (IoT), diseñamos y fabricamos herramientas a la medida que integran hardware y software de forma eficiente. Nuestras soluciones permiten capturar, procesar y convertir datos en información clave para la toma de decisiones en tiempo real, generando impactos medibles en eficiencia, trazabilidad y competitividad en procesos productivos de diversas industrias.
+            </p>
+          </div>
+          <div class="feature-media">
+            <div class="media-frame">
+              <img src="assets/seccion1foto2.jpg"
+                   alt="Desarrollamos el poder del IoT Internet de las Cosas"
+                   loading="lazy"
+                   data-fallback="Subir assets/seccion1foto2.jpg">
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-row is-reversed">
+          <div class="prose">
+            <h3>¿Qué Hacemos?</h3>
+            <p>
+              Saber lo que necesitan nuestros clientes, “sabemos escuchar”. En IoT Tech, nos dedicamos a la innovación constante en tecnología de IoT. Nuestro enfoque está en desarrollar soluciones efectivas que optimicen procesos empresariales y mejoren la experiencia del usuario.
+            </p>
+          </div>
+          <div class="feature-media">
+            <div class="media-frame is-square">
+              <img src="assets/seccion1foto3.jpg"
+                   alt="Qué hacemos en IoT Tech"
+                   loading="lazy"
+                   data-fallback="Subir assets/seccion1foto3.jpg">
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-row">
+          <div class="prose">
+            <h3>Innovación y Tecnología</h3>
+            <p>
+              Ofrecemos soluciones personalizadas que se adaptan a las especificaciones de cada cliente. Desde la consultoría hasta la implementación, trabajamos de la mano con las empresas para asegurar resultados exitosos.
+            </p>
+          </div>
+          <div class="feature-media">
+            <div class="media-frame is-square">
+              <img src="assets/seccion1foto4.jpg"
+                   alt="Innovación y Tecnología en IoT Tech"
+                   loading="lazy"
+                   data-fallback="Subir assets/seccion1foto4.jpg">
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-row is-reversed">
+          <div class="prose">
+            <h3>Generación de Valor</h3>
+            <p>
+              Nuestra propuesta de valor consiste en transformar procesos productivos tradicionales mediante soluciones tecnológicas a la medida, integrando IoT e inteligencia artificial para generar datos en tiempo real, mejorar la toma de decisiones y aumentar la eficiencia, calidad y trazabilidad.
+            </p>
+          </div>
+          <div class="feature-media">
+            <div class="media-frame is-square">
+              <img src="assets/seccion1foto5.jpg"
+                   alt="Generación de Valor con IoT e inteligencia artificial"
+                   loading="lazy"
+                   data-fallback="Subir assets/seccion1foto5.jpg">
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- [SECCIÓN: RESUMEN DE LÍNEAS DE SOLUCIÓN] -->
+    <section class="section section-alt" aria-labelledby="resumen-soluciones-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nuestras Soluciones</span>
+          <h2 id="resumen-soluciones-titulo">Sectores y Aplicaciones IoT</h2>
+          <p class="prose">
+            Atendemos empresas con alguna necesidad de control de activos, de movimiento en tiempo real, de gestión de inventarios y de soluciones de conectividad.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div>
+              <span class="card-tag">Logística y Retail</span>
+              <h3>Sector Logístico y Retail</h3>
+              <p>
+                Los dispositivos IoT han modificado nuestra forma de vivir, la mayoría de las empresas se vale de estas herramientas para hacer crecer sus negocios y la industria del transporte y la distribución no es una excepción. El IoT aplicado a la logística permite mejorar los procesos productivos en cada una de sus fases.
+              </p>
+            </div>
+            <div class="card-footer-action">
+              <a class="btn btn-outline-dark" href="soluciones.html#logistica-retail">Ver detalle de Logística y Retail</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">Corporativo</span>
+              <h3>Sector Corporativo</h3>
+              <p>
+                Seguimiento de Activos (Asset Tracking), Trazabilidad de personas (People Tracking) y Verificación Electrónica de Guardas de Seguridad mediante dispositivos BLE y sistemas de localización en tiempo real.
+              </p>
+            </div>
+            <div class="card-footer-action">
+              <a class="btn btn-outline-dark" href="soluciones.html#sector-corporativo">Ver detalle Sector Corporativo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">Agroindustria · Patente SIC</span>
+              <h3>Colcao</h3>
+              <p>
+                Ofrecemos una tecnología para la fermentación del cacao. Obteniendo una fermentación homogénea, eficiente, estandarizada, con altos niveles en sus propiedades organolépticas, eco sustentable y con nivel de pérdidas mínimo, aumentando los ingresos de los productores.
+              </p>
+            </div>
+            <div class="card-footer-action">
+              <a class="btn btn-outline-dark" href="soluciones.html#colcao">Ver detalle de Colcao</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- [05] FOOTER: Navegación y datos confirmados de contacto -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="index.html" style="margin-bottom: 1rem;">
+            <img class="brand-logo" src="assets/logo.jpg" alt="Logotipo de IoT Tech" width="140" height="42">
+            <span class="brand-name">IoT Tech</span>
+          </a>
+          <p>
+            Especialistas en proyectos basados en IoT Internet de las cosas. Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables.
+          </p>
+          <p><strong>Cobertura:</strong> Latam · <strong>Modalidad:</strong> Mixto</p>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Secciones</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tecnologias.html">Tecnologías</a></li>
+            <li><a href="soluciones.html">Nuestras Soluciones</a></li>
+            <li><a href="compania.html">Nuestra Compañía</a></li>
+            <li><a href="contacto.html">Contacto y Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Contacto Directo</h2>
+          <ul class="footer-links">
+            <li><strong>Dirección:</strong> Carrera 13 #93 35 Bogotá, Colombia</li>
+            <li>
+              <strong>Teléfono / WhatsApp:</strong>
+              <a href="tel:+573054213873" data-track="click_phone" data-location="footer">+57 3054213873</a>
+            </li>
+            <li>
+              <strong>Correo:</strong>
+              <a href="mailto:comercial@iottech.com.co" data-track="click_email" data-location="footer">comercial@iottech.com.co</a>
+            </li>
+            <li><strong>Horarios:</strong> Lunes a viernes de 8:00 am a 6:00 pm, sábados de 8:00 am a 12:00 pm</li>
+            <li>
+              <a href="https://maps.app.goo.gl/gmguYCddTYzzJvRZ8"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 data-track="click_directions"
+                 data-location="footer">
+                Abrir ubicación en Google Maps
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© IoT Tech — NIT / ID: 10203040 — Bogotá, Colombia.</span>
+        <span>Atención en Latam</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

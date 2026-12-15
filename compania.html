@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!--
+  MAPA DEL SITIO
+  [01] HEAD: SEO, favicon (assets/favicon.jpg), Open Graph y medición
+  [02] HEADER: logo (assets/logo.jpg) y navegación multipágina
+  [03] CONTENIDO PRINCIPAL: bloques fieles a la ficha del cliente
+  [04] CONTACTO / UBICACIÓN: canales verificados y Google Maps
+  [05] FOOTER: navegación secundaria y datos legales
+  -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Compañía | Nosotros, Visión y Clientes — IoT Tech</title>
+  <meta name="description" content="Conoce la historia de IoT Tech desde octubre de 2016 en Bogotá, Colombia, nuestra visión hacia la cuarta revolución industrial y los clientes que confían en nuestras soluciones.">
+  <!-- TODO [PENDIENTE CLIENTE]: Agregar etiqueta <link rel="canonical" href="https://DOMINIO-DEFINITIVO/..."> cuando se confirme el dominio final -->
+
+  <!-- Favicon solicitado en carpeta assets -->
+  <link rel="icon" type="image/jpeg" href="assets/favicon.jpg">
+  <link rel="apple-touch-icon" href="assets/favicon.jpg">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="IoT Tech">
+  <meta property="og:title" content="Nuestra Compañía | Nosotros, Visión y Clientes — IoT Tech">
+  <meta property="og:description" content="Conoce la historia de IoT Tech desde octubre de 2016 en Bogotá, Colombia, nuestra visión hacia la cuarta revolución industrial y los clientes que confían en nuestras soluciones.">
+  <meta property="og:image" content="assets/seccion1foto2.jpg">
+
+  <!-- Tipografías legibles con soporte completo en español -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head><body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- [02] HEADER: Logo en assets/logo.jpg y navegación multipágina -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="IoT Tech - Ir al inicio">
+        <img class="brand-logo" src="assets/logo.jpg" alt="Logotipo de IoT Tech" width="140" height="42">
+        <span class="brand-name">IoT Tech</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal">
+        Menú
+      </button>
+
+      <nav class="site-nav" id="menu-principal" data-nav-menu aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="tecnologias.html">Tecnologías</a></li>
+          <li><a href="soluciones.html">Nuestras Soluciones</a></li>
+          <li><a href="compania.html">Nuestra Compañía</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary"
+             href="https://wa.me/573054213873?text=Hola%20IoT%20Tech%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20soluciones%20IoT."
+             target="_blank"
+             rel="noopener noreferrer"
+             data-track="click_whatsapp"
+             data-location="header">
+            Escribir por WhatsApp
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido-principal">
+    <section class="page-banner">
+      <div class="container">
+        <span class="hero-badge">Bogotá, Colombia · Desde Octubre de 2016</span>
+        <h1>Nuestra Compañía</h1>
+        <p>
+          Fábrica de soluciones tecnológicas de IoT de acuerdo con las necesidades de nuestros clientes.
+        </p>
+      </div>
+    </section>
+
+    <!-- [SECCIÓN 4.1: NOSOTROS Y VISIÓN] -->
+    <section class="section" aria-labelledby="nosotros-titulo">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card">
+            <div>
+              <span class="eyebrow">Nosotros</span>
+              <h2 id="nosotros-titulo">Quiénes Somos</h2>
+              <p>
+                IoT Tech es una fábrica de soluciones tecnológicas de IoT de acuerdo con las necesidades de nuestros clientes. Adaptamos Hardware e integramos Software, para desarrollar soluciones innovadoras a la medida, generando valor, para la toma de decisiones.
+              </p>
+              <p>
+                Nuestra startup ubicada en Bogotá, Colombia. Nace en Octubre de 2016, caracterizándonos por idear, desarrollar, integrar y desplegar sistemas y soluciones de Internet de las cosas (IoT) según las necesidades de los sectores productivos, los estándares de calidad de cada sector y la caracterización del entorno en lo tecnológico, social, político, económico y medio ambiental.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="eyebrow">Visión</span>
+              <h2>Nuestra Visión</h2>
+              <p>
+                A través de la tecnología del “Internet de las cosas” IoT ofrecemos una continua e innovadora búsqueda de productos llevados a servicio para cubrir las necesidades de los sectores productivos de forma eficiente, racional y humanizada. De esta forma ser capaces de ser líderes en la cuarta (4) revolución industrial.
+              </p>
+              <div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--color-border);">
+                <p><strong>Diferenciador principal:</strong> Personalizamos la solución en tiempos reducidos.</p>
+                <p style="margin-bottom: 0;"><strong>Cliente ideal:</strong> Empresas con alguna necesidad de control de activos, de movimiento en tiempo real, de gestión de inventarios, de soluciones de conectividad.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- [SECCIÓN 4.2: NUESTROS CLIENTES] -->
+    <section class="section section-alt" aria-labelledby="clientes-titulo">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Trayectoria Comprobada</span>
+          <h2 id="clientes-titulo">Nuestros Clientes</h2>
+          <p class="prose">
+            Organizaciones que han trabajado con las soluciones tecnológicas de IoT Tech.
+          </p>
+        </div>
+
+        <div class="client-pill-grid">
+          <div class="client-pill">Orange Business Services</div>
+          <div class="client-pill">Seguridad Oncor</div>
+          <div class="client-pill">Connect Bogotá Región</div>
+          <div class="client-pill">Caravela Coffee</div>
+          <div class="client-pill">Dielcom</div>
+          <div class="client-pill">San Pedro Plaza Comercial</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- [05] FOOTER: Navegación y datos confirmados de contacto -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="index.html" style="margin-bottom: 1rem;">
+            <img class="brand-logo" src="assets/logo.jpg" alt="Logotipo de IoT Tech" width="140" height="42">
+            <span class="brand-name">IoT Tech</span>
+          </a>
+          <p>
+            Especialistas en proyectos basados en IoT Internet de las cosas. Soluciones tecnológicas para la obtención de información de su negocio, para la toma de decisiones oportunas y rentables.
+          </p>
+          <p><strong>Cobertura:</strong> Latam · <strong>Modalidad:</strong> Mixto</p>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Secciones</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="tecnologias.html">Tecnologías</a></li>
+            <li><a href="soluciones.html">Nuestras Soluciones</a></li>
+            <li><a href="compania.html">Nuestra Compañía</a></li>
+            <li><a href="contacto.html">Contacto y Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-title">Contacto Directo</h2>
+          <ul class="footer-links">
+            <li><strong>Dirección:</strong> Carrera 13 #93 35 Bogotá, Colombia</li>
+            <li>
+              <strong>Teléfono / WhatsApp:</strong>
+              <a href="tel:+573054213873" data-track="click_phone" data-location="footer">+57 3054213873</a>
+            </li>
+            <li>
+              <strong>Correo:</strong>
+              <a href="mailto:comercial@iottech.com.co" data-track="click_email" data-location="footer">comercial@iottech.com.co</a>
+            </li>
+            <li><strong>Horarios:</strong> Lunes a viernes de 8:00 am a 6:00 pm, sábados de 8:00 am a 12:00 pm</li>
+            <li>
+              <a href="https://maps.app.goo.gl/gmguYCddTYzzJvRZ8"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 data-track="click_directions"
+                 data-location="footer">
+                Abrir ubicación en Google Maps
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© IoT Tech — NIT / ID: 10203040 — Bogotá, Colombia.</span>
+        <span>Atención en Latam</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

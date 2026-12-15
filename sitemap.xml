@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO [PENDIENTE CLIENTE]: Reemplazar https://DOMINIO-DEFINITIVO por la URL real en producción antes de enviar a Google Search Console -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://DOMINIO-DEFINITIVO/index.html</loc>
+  </url>
+  <url>
+    <loc>https://DOMINIO-DEFINITIVO/tecnologias.html</loc>
+  </url>
+  <url>
+    <loc>https://DOMINIO-DEFINITIVO/soluciones.html</loc>
+  </url>
+  <url>
+    <loc>https://DOMINIO-DEFINITIVO/compania.html</loc>
+  </url>
+  <url>
+    <loc>https://DOMINIO-DEFINITIVO/contacto.html</loc>
+  </url>
+</urlset>
